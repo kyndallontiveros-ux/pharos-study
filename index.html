@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pharos: Bible Study &amp; Library — Offline Scripture, Greek &amp; Hebrew Workspace</title>
+  <meta name="description" content="A 100% offline Bible study workspace for macOS, iPadOS, and iOS featuring 17 Bible translations, Greek &amp; Hebrew interlinears, morphology charts, 5 classic commentaries, and 149 historical &amp; classical works." />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    :root {
+      --bg: #071426;
+      --surface: #0d1f3a;
+      --surface-2: #12284a;
+      --border: rgba(96, 165, 250, 0.2);
+      --text: #eef4fc;
+      --muted: #9db4d4;
+      --accent: #4ca3ff;
+      --accent-soft: rgba(76, 163, 255, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top center, #0e2547 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 22px 64px; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--text); font-weight: 700; font-size: 1.1rem; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,0.45); }
+    nav { display: flex; gap: 20px; font-size: 0.95rem; }
+    nav a { color: var(--muted); font-weight: 500; }
+    nav a.active, nav a:hover { color: var(--text); text-decoration: none; }
+    .hero { text-align: center; padding: 56px 0 42px; }
+    .hero img { width: 108px; height: 108px; border-radius: 24px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55); margin-bottom: 20px; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.15; margin: 0 0 16px; letter-spacing: -0.02em; }
+    .lead { max-width: 680px; margin: 0 auto 28px; color: var(--muted); font-size: 1.12rem; }
+    .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .btn.primary { background: var(--accent); color: #051224; border-color: transparent; }
+    .btn:hover { text-decoration: none; filter: brightness(1.08); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 32px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 1.08rem; color: #fff; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <img src="icon.png" alt="Pharos icon" />
+        <span>Pharos: Bible Study &amp; Library</span>
+      </a>
+      <nav>
+        <a class="active" href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <img src="icon.png" alt="Pharos App Icon" />
+      <br />
+      <span class="badge">macOS &middot; iPadOS &middot; iOS &middot; 100% Offline</span>
+      <h1>Deep Scripture Study.<br />Zero Distractions.</h1>
+      <p class="lead">
+        Pharos brings together 17 offline Bible translations, word-by-word Greek &amp; Hebrew interlinears,
+        interactive morphology charts, 5 classic commentaries, and a 215-book historical &amp; classical library—built
+        for speed, depth, and complete privacy with no accounts or subscriptions.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html">Support &amp; User Guide</a>
+        <a class="btn" href="privacy.html">Privacy Policy (Data Not Collected)</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>17 Offline Bible Translations</h2>
+        <p>Compare up to 4 translations side-by-side with Parallel Diff Highlighting—including KJV+, BSB, MSB, YLT, Darby, ABP+, Brenton LXX, JPS, WEB, ASV, Geneva, Douay-Rheims, SBLGNT, TR, WLC Hebrew, Latin Vulgate, and Latin American Spanish.</p>
+      </div>
+      <div class="card">
+        <h2>Greek &amp; Hebrew Original Languages</h2>
+        <p>STEPBible Hebrew (TAHOT) &amp; Greek (TAGNT) interlinears, clickable morphology parsing cards, interactive verb/noun &amp; 7-stem Hebrew charts, Translation Wheel, Strong’s root chains, and 19,700+ Septuagint bridges.</p>
+      </div>
+      <div class="card">
+        <h2>5 Complete Classic Commentaries</h2>
+        <p>Read Adam Clarke, Matthew Henry, Jamieson-Fausset-Brown, Keil &amp; Delitzsch (OT), and Albert Barnes (NT) at the Verse, Chapter, or Book level with clickable Scripture links.</p>
+      </div>
+      <div class="card">
+        <h2>215-Book Historical &amp; Classical Library</h2>
+        <p>Search across Canonical Scripture, Deuterocanon, 1 &amp; 2 Enoch, Jubilees, Dead Sea Scrolls, Philo, Josephus, 39 Early Church Fathers, Aristotle, and St. Thomas Aquinas—plus 344,000+ cross-references and Ancient Echoes.</p>
+      </div>
+      <div class="card">
+        <h2>Rich Notes &amp; Tab Groups</h2>
+        <p>Write live-formatted outlines (Harvard &amp; Numeric), link color-coded Tab Groups with <code>[[</code>, print or save to PDF, and export Markdown or full JSON backups anytime.</p>
+      </div>
+      <div class="card">
+        <h2>100% Offline &amp; Private</h2>
+        <p>No logins, no tracking, no ads, and no cloud lock-in. Every book, lexicon, note, and highlight stays privately on your own Mac, iPad, or iPhone.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Pharos Bible Study</span>
+      <span>Questions? <a href="mailto:secondary22@icloud.com">secondary22@icloud.com</a> &middot; <a href="privacy.html">Privacy Policy</a></span>
+    </footer>
+  </div>
+</body>
+</html>
